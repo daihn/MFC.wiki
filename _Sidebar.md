@@ -4,7 +4,7 @@
     * [Window处理消息机制](https://github.com/daihn/MFC/wiki/Window%E5%A4%84%E7%90%86%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6)    
     * [MFC消息机制](https://github.com/daihn/MFC/wiki/MFC%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6%E5%8E%9F%E7%90%86%E5%9B%BE)
     * [MFC消息机制代码](https://github.com/daihn/MFC/wiki/MFC%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6%E4%BB%A3%E7%A0%81%E8%BF%87%E7%A8%8B)
-
+    * [MFC创建一个窗口]（https://github.com/daihn/summary/wiki/MFC%E4%B9%8B%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%AA%97%E5%8F%A3）
   * MFC控件
 
   * MFC多线程
