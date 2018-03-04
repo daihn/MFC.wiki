@@ -1,5 +1,3 @@
-# 目录
-
 * 1.MFC学习  
   * MFC底层实现
     * [Win32窗口实现](https://github.com/daihn/MFC/wiki/Win32%E7%AA%97%E5%8F%A3%E5%AE%9E%E7%8E%B0)
@@ -8,6 +6,7 @@
     * [MFC创建一个窗口](https://github.com/daihn/MFC/wiki/MFC%E5%85%A5%E9%97%A8)
     * [MFC消息机制代码](https://github.com/daihn/MFC/wiki/MFC%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6)
     * [MFC的字符集](https://github.com/daihn/MFC/wiki/MFC%E5%AD%97%E7%AC%A6%E9%9B%86)
+  * MFC框架
     * [MFC框架简介](https://github.com/daihn/MFC/wiki/MFC%E6%A1%86%E6%9E%B6)
   * MFC控件
 
