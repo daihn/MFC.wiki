@@ -11,7 +11,7 @@
   * MFC控件
     * [模态对话框](https://github.com/daihn/MFC/wiki/%E6%A8%A1%E6%80%81%E5%AF%B9%E8%AF%9D%E6%A1%86)
     * [非模态对话框](https://github.com/daihn/MFC/wiki/%E9%9D%9E%E6%A8%A1%E6%80%81%E5%AF%B9%E8%AF%9D%E6%A1%86)
-    * [模态与非模态总结]
+    * [模态与非模态总结](https://github.com/daihn/MFC/wiki/%E6%A8%A1%E6%80%81%E4%B8%8E%E9%9D%9E%E6%A8%A1%E6%80%81%E6%80%BB%E7%BB%93)
   * MFC多线程
 
   * 销售管理项目
