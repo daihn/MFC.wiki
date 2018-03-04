@@ -16,7 +16,7 @@
 
 <br>
   <pre>
-     /* -------------------------------------------------------------------
+/* -------------------------------------------------------------------
                     MyWindows.c -- 基本窗口模型  
 				《Windows 程序设计（SDK）》视频教程                    
 --------------------------------------------------------------------*/
@@ -96,9 +96,5 @@ LRESULT CALLBACK WndProc(HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
 
 	return DefWindowProc(hwnd, message, wParam, lParam);
 }
-
-
-
-
   </pre>
 </br>
