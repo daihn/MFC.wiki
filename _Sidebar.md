@@ -1,8 +1,9 @@
 * 1.MFC学习  
   * MFC底层实现
     * [Win32窗口实现](https://github.com/daihn/MFC/wiki/Win32%E7%AA%97%E5%8F%A3%E5%AE%9E%E7%8E%B0)
+    * [Window处理消息机制](https://github.com/daihn/MFC/wiki/Window%E5%A4%84%E7%90%86%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6)    
     * [MFC消息机制](https://github.com/daihn/MFC/wiki/MFC%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6%E5%8E%9F%E7%90%86%E5%9B%BE)
-    * [Window处理消息机制](https://github.com/daihn/MFC/wiki/Window%E5%A4%84%E7%90%86%E6%B6%88%E6%81%AF%E6%9C%BA%E5%88%B6)
+
   * MFC控件
 
   * MFC多线程
