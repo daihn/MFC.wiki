@@ -25,5 +25,7 @@
 原理图：  
 ![原理图](https://github.com/daihn/summary/blob/master/picture/消息机制.png)
 
-说明：
+详细说明：
 https://www.cnblogs.com/DeeLMind/p/6886067.html
+
+代码部分键code：MFC机制
