@@ -14,6 +14,7 @@
     * [模态与非模态总结](https://github.com/daihn/MFC/wiki/%E6%A8%A1%E6%80%81%E4%B8%8E%E9%9D%9E%E6%A8%A1%E6%80%81%E6%80%BB%E7%BB%93)
     * [静态文本控件](https://github.com/daihn/MFC/wiki/%E9%9D%99%E6%80%81%E6%96%87%E6%9C%AC%E6%8E%A7%E4%BB%B6)
     * [按钮控件](https://github.com/daihn/MFC/wiki/%E6%8C%89%E9%92%AE%E6%8E%A7%E4%BB%B6)
+    * [编辑文本框](https://github.com/daihn/MFC/wiki/%E7%BC%96%E8%BE%91%E6%A1%86%E6%8E%A7%E4%BB%B6)
   * MFC多线程
 
   * 销售管理项目
