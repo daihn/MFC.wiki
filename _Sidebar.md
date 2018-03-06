@@ -16,6 +16,7 @@
     * [按钮控件](https://github.com/daihn/MFC/wiki/%E6%8C%89%E9%92%AE%E6%8E%A7%E4%BB%B6)
     * [编辑文本框](https://github.com/daihn/MFC/wiki/%E7%BC%96%E8%BE%91%E6%A1%86%E6%8E%A7%E4%BB%B6)
     * [下拉框使用](https://github.com/daihn/MFC/wiki/%E4%B8%8B%E6%8B%89%E6%A1%86%E4%BD%BF%E7%94%A8)
+    * [列表控件](https://github.com/daihn/MFC/wiki/%E5%88%97%E8%A1%A8%E6%8E%A7%E4%BB%B6)
   * MFC多线程
 
   * 销售管理项目
