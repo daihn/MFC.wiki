@@ -21,6 +21,8 @@
     * [标签控件](https://github.com/daihn/MFC/wiki/%E6%A0%87%E7%AD%BE%E6%8E%A7%E4%BB%B6)
   * MFC多线程
     * [MFC简介](https://github.com/daihn/MFC/wiki/MFC%E7%BA%BF%E7%A8%8B%E6%80%BB%E4%BD%93%E4%BB%8B%E7%BB%8D)
+    * [UI线程](https://github.com/daihn/MFC/wiki/MFC%E7%9A%84UI%E7%BA%BF%E7%A8%8B)
+    * [工作线程]
   * 销售管理项目
 
 * 2.MFC常用小知识
