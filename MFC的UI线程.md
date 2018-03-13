@@ -29,3 +29,6 @@ IMPLEMENT_DYNCREATE(CMyThread, CWinThread)
 <pre>
 AfxBeginThread(RUNTIME_CLASS(CMyThread));
 </pre>
+
+#### 总结：
+总的来说，MFC提供的“UI线程”，默认为线程实现了一个带OnIdle机制的消息循环，同时，它Attach了应用程序主窗口，m_pMainWindow被设为了应用程序主窗口，它在OnIdle以及ProcessMessageFilter中被用到。注意到在_AfxThreadEntry中有一行AfxInitThread，这里面注册了一个消息钩子，钩子回调函数里面会调用ProcessMessageFilter。当处于帮助模式的时候，这个函数会向m_pMainWindow发送code为ID_HELP的WM_COMMAND消息。
