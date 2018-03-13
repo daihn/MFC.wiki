@@ -12,4 +12,4 @@ CWinThread* AFXAPI AfxBeginThread(CRuntimeClass* pThreadClass,
                                   LPSECURITY_ATTRIBUTES lpSecurityAttrs = NULL);
 </pre>
 
-- 3.我们按照(<herf>https://github.com/daihn/MFC/wiki/MFC%E7%9A%84UI%E7%BA%BF%E7%A8%8B%E5%AE%98%E6%96%B9%E8%AF%B4%E6%98%8E</href>)的指示，来创建一个“UI线程”。
+- 3.我们按照(<herf>https://github.com/daihn/MFC/wiki/User-Interface-Thread</href>)的指示，来创建一个“UI线程”。
