@@ -1,4 +1,4 @@
-转载：http://blog.csdn.net/weiwenhp/article/details/8649868#t0
+转载：http://blog.csdn.net/weiwenhp/article/details/8649868
 
 ##### 1.线程简介
 我们知道一般情况程序中的代码都是按顺序从头开始一行一行的执行以最后.中间不能出现同时执行的情况.比如一段代码调用两个函数  
