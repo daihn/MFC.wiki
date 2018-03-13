@@ -1,3 +1,5 @@
+MFC的UI线程官方说明：
+
 Multithreading: Creating User-Interface Threads
 Visual Studio 2012
 Other Versions
