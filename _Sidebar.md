@@ -26,7 +26,7 @@
   * 销售管理项目
 
 * 2.MFC常用小知识
-
+  * [MFC中printf](https://github.com/daihn/MFC/wiki/MFC%E4%B8%AD%E7%9A%84printf)
 
 * 3.MFC不常用小知识
 
